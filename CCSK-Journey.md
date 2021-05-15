@@ -2,7 +2,7 @@ Hi
 
 Hope you are doing well. 
 
-I would like to share my CCSK (Certified Cloud Secuirty Knowledge) certificate from cloudsecurityalliance.org journey with you and hope the below plan help you in acquiring the necessary knowledge and clearing exam. 
+I would like to share my CCSK (Certified Cloud Secuirty Knowledge) certificate journey from cloudsecurityalliance.org with you and hope the below plan help you in acquiring the necessary knowledge and clearing exam. 
 
 Exam Format#   The CCSK is an open-book, online exam
 Time #  90 minutes with 60 multiple-choice questions with no -ve marking 
