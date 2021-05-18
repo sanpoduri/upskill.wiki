@@ -17,11 +17,11 @@ The best part for this exam is, all the material is available in cloudsecurityal
 3. ENISA Cloud Security Guide for SMEs 
 
 Objective of this exam
-**********
+****************
 This exam is a non-technical test and it is intended to give you an understanding of various offerings such as cloud deployment models/service models and security options available on cloud for a consumer
 
 Prepartion Plan
-*****
+************
 The below study plan is for those individuals who have limited/No cloud background. This certificate can be cleared in a months time , with a overall prepartion of 12 to 15 hrs of study. 
 
 Course breakup #  1. There are about 14 domains in Security Guidance document and I assume you are a working professional so you can plan to read 3/4 domains per week.  
