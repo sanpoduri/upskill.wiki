@@ -4,9 +4,9 @@ Hope you are doing well.
 
 I would like to share my CCSK (Certified Cloud Secuirty Knowledge) certificate journey from cloudsecurityalliance.org with you and hope the below plan help you in acquiring the necessary knowledge and clearing the exam. 
 
-Exam Format#   The CCSK is an open-book, online exam
-Time #  90 minutes with 60 multiple-choice questions with no -ve marking 
-Schedule# No pre-scheduling is needed, you can buy and write whenever you are ready
+1. Exam Format#   The CCSK is an open-book, online exam
+2. Time #  90 minutes with 60 multiple-choice questions with no -ve marking 
+3. Schedule# No pre-scheduling is needed, you can buy and write whenever you are ready
 
 Material to follow #  
 ************
